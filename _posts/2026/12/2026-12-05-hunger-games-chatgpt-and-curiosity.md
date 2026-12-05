@@ -21,6 +21,8 @@ Here is what ChatGPT told me:
 
 **Beetee Latier — The Hunger Games: Catching Fire.**
 
+![An AI-generated portrait of me as a Beetee-inspired District 3 strategist](/images/2026/12/district-3-strategist-portrait.png)
+
 1. **You see technology as a force multiplier.** Beetee uses engineering and intelligence to overcome seemingly impossible challenges, much like your approach to transforming education through AI and Lupo.
 
 2. **You challenge conventional thinking.** Your Breakthrough Lab initiative reflects Beetee's mindset: revisiting previously unsolvable problems rather than accepting existing limitations.
