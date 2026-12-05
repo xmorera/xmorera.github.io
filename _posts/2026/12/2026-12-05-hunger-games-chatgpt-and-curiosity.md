@@ -19,13 +19,13 @@ Curiosity is one of the things that drives me. Of course, I said yes.
 
 Here is what ChatGPT told me:
 
-> **Beetee Latier — The Hunger Games: Catching Fire.**
->
-> 1. **You see technology as a force multiplier.** Beetee uses engineering and intelligence to overcome seemingly impossible challenges, much like your approach to transforming education through AI and Lupo.
->
-> 2. **You challenge conventional thinking.** Your Breakthrough Lab initiative reflects Beetee's mindset: revisiting previously unsolvable problems rather than accepting existing limitations.
->
-> 3. **You think in systems.** You instinctively connect technology, business strategy, human behavior and long-term outcomes. Beetee similarly looks beyond the immediate problem to understand how the entire system works—and how to change it.
+**Beetee Latier — The Hunger Games: Catching Fire.**
+
+1. **You see technology as a force multiplier.** Beetee uses engineering and intelligence to overcome seemingly impossible challenges, much like your approach to transforming education through AI and Lupo.
+
+2. **You challenge conventional thinking.** Your Breakthrough Lab initiative reflects Beetee's mindset: revisiting previously unsolvable problems rather than accepting existing limitations.
+
+3. **You think in systems.** You instinctively connect technology, business strategy, human behavior and long-term outcomes. Beetee similarly looks beyond the immediate problem to understand how the entire system works—and how to change it.
 
 What I found particularly interesting was not just the answer. It was that a simple question about a movie turned into an unexpected opportunity for self-reflection.
 
