@@ -16,6 +16,8 @@ So I asked it to look again.
 
 The second pass found about 187 identifiable conversations, spanning September 27 through December 9. ChatGPT searched smaller date ranges, grouped apparent continuations, and assigned each conversation one main topic. It could only count the history it could retrieve. Here’s the broad breakdown, with the personal side grouped together.
 
+![Bar chart of roughly 187 chats: everyday life 45%, professional work 39%, and technology and creative projects 16%.]({{ '/assets/images/2026/12/how-i-used-chatgpt-in-the-last-two-months/conversation-topics.svg' | relative_url }})
+
 | What I brought to ChatGPT | Approximate chats | Share |
 |---|---:|---:|
 | Everyday life, family, travel, and personal interests | 84 | 45% |

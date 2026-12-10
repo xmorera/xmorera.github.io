@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="378" viewBox="0 0 800 378" role="img" aria-labelledby="title desc">
+<title id="title">How I used ChatGPT</title>
+<desc id="desc">Estimated breakdown of 187 conversations. Everyday life 45%, professional work 39%, and technology and creative work 16%.</desc>
+<rect width="800" height="378" rx="16" fill="#faf7f0"/>
+<g font-family="Arial, sans-serif" fill="#182d32">
+<text x="36" y="50" font-size="34" font-weight="700">How I used ChatGPT</text>
+<text x="36" y="83" font-size="20">About 187 conversations · September 27 – December 9, 2026</text>
+<text x="36" y="136" font-size="22">Everyday life, family, travel &amp; personal interests</text>
+<text x="764" y="136" text-anchor="end" font-size="23" font-weight="700">84 · 45%</text>
+<rect x="36" y="149" width="672" height="18" rx="4" fill="#20665a"/>
+<text x="36" y="220" font-size="22">Business, leadership, teaching &amp; compliance</text>
+<text x="764" y="220" text-anchor="end" font-size="23" font-weight="700">73 · 39%</text>
+<rect x="36" y="233" width="584" height="18" rx="4" fill="#38617c"/>
+<text x="36" y="304" font-size="22">Technology, creative projects &amp; publishing</text>
+<text x="764" y="304" text-anchor="end" font-size="23" font-weight="700">30 · 16%</text>
+<rect x="36" y="317" width="240" height="18" rx="4" fill="#946137"/>
+</g></svg>
