@@ -6,9 +6,13 @@ categories: ["Posts"]
 tags: ["Entrepreneurship", "Personal Growth", "Leadership"]
 ---
 
-For much of my professional career, I have been in the business of teaching people. From classroom training to creating online courses, the tools and the delivery mechanisms have evolved, but the underlying mission has remained the same: helping people acquire the knowledge they need to move forward in life.
+For much of my professional career, my business has revolved around creating and delivering training for multiple companies. As a curriculum developer, trainer and online course author, I have helped people acquire the knowledge and skills they need to do their jobs better.
 
-Building Lupo.ai represents another evolution of that mission. Instead of focusing exclusively on creating educational content myself, I am building technology that can help organizations create, distribute and make better use of their own knowledge.
+Today, my business is evolving. With Lupo.ai, I am moving from creating training for companies to building a platform that enables companies to turn their own knowledge into better execution.
+
+The idea goes beyond creating courses. Organizations need to capture what their people know, transform it into effective learning experiences and make that knowledge accessible at the moment it is needed. The objective is not simply to train more people, but to help them make better decisions, perform their work more effectively and achieve their objectives.
+
+I think of this as the journey from knowledge to execution. The business model is evolving, but the underlying mission remains the same: helping people learn and apply what they know to move forward.
 
 The evolution of a business, however, also requires the evolution of the person building it. And there is one question I think every ambitious entrepreneur should ask:
 
