@@ -1,0 +1,75 @@
+---
+layout: post
+title: "The Danger of Postponing Life Until You Succeed"
+date: 2026-12-12
+categories: ["Posts"]
+tags: ["Entrepreneurship", "Personal Growth", "Leadership"]
+---
+
+For much of my professional career, I have been in the business of teaching people. From classroom training to creating online courses, the tools and the delivery mechanisms have evolved, but the underlying mission has remained the same: helping people acquire the knowledge they need to move forward in life.
+
+Building Lupo.ai represents another evolution of that mission. Instead of focusing exclusively on creating educational content myself, I am building technology that can help organizations create, distribute and make better use of their own knowledge.
+
+The evolution of a business, however, also requires the evolution of the person building it. And there is one question I think every ambitious entrepreneur should ask:
+
+**Am I building a better life, or am I postponing my life until I have built a better business?**
+
+## The moving finish line
+
+Entrepreneurship makes it remarkably easy to defer happiness.
+
+Once the product is ready, I will have more time. Once we reach the next milestone, I will disconnect. Once the business is established, I will enjoy the freedom that motivated me to become an entrepreneur in the first place.
+
+The problem is that every milestone creates another one. A product needs customers. Customers need support. Growth introduces complexity. New opportunities require new decisions.
+
+These are not necessarily signs that something is wrong. They are part of building a business. But if peace of mind is always contingent on completing the next stage, the finish line will keep moving.
+
+There is nothing wrong with delayed gratification. There is something worth questioning about indefinitely delayed living.
+
+## Thinking is not always progress
+
+One of the most useful skills an entrepreneur can develop is the ability to distinguish productive thinking from repetitive worrying.
+
+Productive thinking leads to a decision, an experiment, a conversation or a next action. Repetitive worrying revisits the same uncertainty without changing what can be done about it.
+
+It is possible to spend an entire afternoon away from a computer and still be mentally at work.
+
+I find the distinction important because rest is not the opposite of ambition. It is part of sustaining it. A mind that has room to recover has more room to create, listen and reconsider its assumptions.
+
+## The business is evolving. So should the entrepreneur.
+
+Moving from one business model to another requires learning new skills, questioning familiar assumptions and becoming comfortable with uncertainty.
+
+But professional evolution should not be limited to acquiring new capabilities. It should also involve learning how to carry responsibility without letting it occupy every available moment.
+
+I want to measure progress not only by what I accomplish, but also by how well I live while accomplishing it.
+
+That means remembering a few principles:
+
+- **Rest is maintenance, not a reward.** Recovery does not have to wait until the work is finished.
+- **Worrying is not the same as solving.** When a thought no longer produces a useful action, revisiting it may not be the best use of attention.
+- **Presence is a form of generosity.** Undivided attention is worth giving to the people and experiences that matter.
+- **A business is something I build, not the entirety of who I am.** Professional identity should enrich a life rather than replace it.
+- **Ambition should serve life, not consume it.** The means should not undermine the very purpose for which we pursue success.
+
+## A small experiment
+
+Rather than waiting for a quieter chapter of life, I think it makes sense to create small pockets of it now.
+
+Start the morning without immediately checking work. Take a walk without turning it into a planning session. Enjoy a conversation without mentally drafting the next email. Spend some time learning something simply because it is interesting.
+
+And when business worries inevitably return, write down the next actionable step and give yourself permission to leave the problem there until you can actually do something about it.
+
+None of this requires becoming less ambitious. It requires recognizing that not every waking moment needs to be an investment in a future outcome.
+
+## Defining success differently
+
+I remain deeply committed to building the future of adult education. That is a mission I intend to pursue for a long time.
+
+But the next stage of my evolution as an entrepreneur is not only about building better technology or a better business. It is also about developing a more sustainable relationship with ambition itself.
+
+Success should include curiosity, health, meaningful relationships, the freedom to enjoy ordinary moments, and the satisfaction of doing work that matters.
+
+I am not building a successful company so that I can eventually begin living.
+
+**I am building a company as part of a life that deserves to be lived now.**
